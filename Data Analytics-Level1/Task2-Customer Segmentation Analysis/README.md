@@ -63,10 +63,9 @@ Task2-Customer Segmentation Analysis/
 | Average Customer Lifetime Revenue | ₹9,755.06 |
 | Average Quantity per Transaction | 1.95 |
 
-### Customer Segments (`K = 2`)
+### Customer Segments (`K = 3`)
 | Cluster | Segment | Customers | Share (%) | Avg Recency (days) | Avg Frequency | Avg Monetary (₹) | Recommended Action |
 | :---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| **3** | **Champions** | 148 | 17.45% | 69.28 | 9.05 | ₹19,106.36 | VIP rewards, exclusive offers, loyalty points, and premium memberships |
 | **0** | **Loyal Customers** | 327 | 38.56% | 77.63 | 6.73 | ₹10,614.39 | Membership programs, personalized offers, and cross-selling campaigns |
 | **1** | **Regular Customers** | 226 | 26.65% | 77.00 | 4.10 | ₹5,185.24 | Discount coupons, product bundles, and personalized recommendations |
 | **2** | **Hibernating Customers** | 147 | 17.33% | 334.82 | 3.63 | ₹5,454.25 | Reactivation campaigns, special discounts, and win-back emails |
