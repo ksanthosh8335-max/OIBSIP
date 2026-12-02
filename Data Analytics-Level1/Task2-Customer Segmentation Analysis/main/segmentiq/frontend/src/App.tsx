@@ -5,6 +5,7 @@ import {
   Menu,
   Sparkles,
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { AnalysisResponse, PageId } from './types/analytics';
 import { api } from './lib/api';
 import { Sidebar, NAV_ITEMS } from './components/Sidebar';
@@ -175,6 +176,7 @@ export default function App() {
 
         <main className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">{renderPage()}</main>
       </div>
+      <Analytics />
     </div>
   );
 }
