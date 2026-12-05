@@ -36,7 +36,11 @@ app.add_middleware(
 _CURRENT_SESSION: Optional[AnalyticsSession] = None
 
 SAMPLE_DATASET_PATH = (
+<<<<<<< HEAD
     Path(__file__).resolve().parents[3] / "Dataset" / "retail_sales_custom_dataset.csv"
+=======
+    Path(__file__).resolve().parents[4] / "Dataset" / "retail_sales_custom_dataset.csv"
+>>>>>>> 3db78d48 (Initial commit)
 )
 
 if SAMPLE_DATASET_PATH.exists():
