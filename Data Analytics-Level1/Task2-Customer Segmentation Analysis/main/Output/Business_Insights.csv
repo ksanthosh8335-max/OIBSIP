@@ -1,5 +1,0 @@
-Cluster,Customer_Count,Average_Recency,Average_Frequency,Average_Monetary,Customer_Percentage,Customer_Segment,Marketing_Recommendation,Business_Insight
-0,327,77.63,6.73,10614.39,38.56,Loyal Customers,"Introduce membership programs, personalised offers and cross-selling campaigns.","Loyal Customers represent 38.56% of customers, with average spending of ₹10,614.39."
-1,226,77.0,4.1,5185.24,26.65,Regular Customers,"Encourage repeat purchases through discount coupons, product bundles and recommendations.","Regular Customers represent 26.65% of customers, with average spending of ₹5,185.24."
-2,147,334.82,3.63,5454.25,17.33,Hibernating Customers,"Launch reactivation campaigns, special discounts and personalised win-back emails.","Hibernating Customers represent 17.33% of customers, with average spending of ₹5,454.25."
-3,148,69.28,9.05,19106.36,17.45,Champions,"Provide VIP rewards, exclusive offers, loyalty points and premium memberships.","Champions represent 17.45% of customers, with average spending of ₹19,106.36."
