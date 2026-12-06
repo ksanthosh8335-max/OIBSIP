@@ -43,10 +43,6 @@ Task2-Customer Segmentation Analysis/
 │   ├── 11_KMeans_Clustering_Results.csv
 │   ├── 12_Customer_Cluster_Profile.csv
 │   └── 13_Business_Insights.csv
-├── segmentiq/
-│   ├── backend/          # FastAPI REST API, analytics pipeline & report generator
-│   ├── frontend/         # React + TypeScript + Tailwind CSS + Recharts dashboard
-│   └── README.md
 ├── README.md
 └── requirements.txt
 ```
