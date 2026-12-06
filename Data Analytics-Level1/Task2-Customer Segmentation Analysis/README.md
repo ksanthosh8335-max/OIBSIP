@@ -110,6 +110,7 @@ Task2-Customer Segmentation Analysis/
 
 ## Setup & Usage
 
+
 ### 1. Run the Jupyter Notebook
 
 Install dependencies and launch the notebook:
