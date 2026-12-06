@@ -1,1 +1,0 @@
-# SEGMENTIQ Analytics Backend Package
