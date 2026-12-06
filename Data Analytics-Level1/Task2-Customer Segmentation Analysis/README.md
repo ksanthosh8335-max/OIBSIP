@@ -139,27 +139,6 @@ jupyter notebook main/Customer_Segmentation_Analysis.ipynb
 Generated charts (`01`--`08`, `.png`) and tables (`09`--`13`, `.csv`)
 are saved in the `Output/` directory.
 
-### 2. Run the SEGMENTIQ Web Platform Locally
-
-See [`segmentiq/README.md`](segmentiq/README.md) for complete platform
-setup details.
-
-**Terminal 1 -- FastAPI Backend (Port 8000)**
-
-``` powershell
-cd segmentiq/backend
-.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
-```
-
-**Terminal 2 -- React Frontend (Port 5173)**
-
-``` powershell
-cd segmentiq/frontend
-npm run dev
-```
-
-Open <http://localhost:5173> in your browser to upload a CSV or load the
-sample retail sales dataset.
 
 ## Technologies Used
 
