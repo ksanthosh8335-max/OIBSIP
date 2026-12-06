@@ -134,7 +134,7 @@ are saved in the `Output/` directory.
 -   **Development:** Jupyter Notebook, VS Code
 
 ## Internship
-
+**Name:** Santhosh K
 **Organization:** Oasis Infobyte\
 **Role:** Data Analytics Intern\
 **Project:** Level 1 -- Task 2: Customer Segmentation Analysis
