@@ -7,9 +7,9 @@ This project cleans and validates the Titanic passenger dataset using Python, Pa
 ```text
 Task3-CleaningData/
 |-- dataset/
-|   `-- Titanic-Dataset(1).csv
+|   `-- Titanic-Dataset.csv
 |-- main/
-|   `-- DATACLEANING.ipynb
+|   `-- Data Cleaning.ipynb
 |-- output/
 |   `-- titanic_cleaned.csv
 `-- README.md
