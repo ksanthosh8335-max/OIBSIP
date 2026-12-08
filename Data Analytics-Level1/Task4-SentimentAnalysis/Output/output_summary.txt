@@ -1,0 +1,23 @@
+TASK 4 - SENTIMENT ANALYSIS OUTPUT SUMMARY
+============================================
+
+Dataset
+- Source: sentiment_data.csv
+- Total rows: 241,145
+- Sentiment distribution:
+- Positive: 103,059
+- Neutral: 82,972
+- Negative: 55,114
+
+Model Evaluation
+- Multinomial Naive Bayes: Accuracy 67.60%, Precision 68.65%, Recall 67.60%, F1-Score 66.75%
+- Logistic Regression: Accuracy 79.82%, Precision 79.97%, Recall 79.82%, F1-Score 79.68%
+- Best performing model: Logistic Regression
+
+Test Results
+- Test rows: 42,814
+- Misclassified examples: 8,642
+
+Positive sentiment support: 18,843
+Neutral sentiment support: 14,311
+Negative sentiment support: 9,660
