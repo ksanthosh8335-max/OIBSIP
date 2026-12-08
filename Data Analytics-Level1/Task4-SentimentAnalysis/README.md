@@ -161,7 +161,7 @@ The developed system provides a foundation for analyzing customer feedback, unde
 
 ## 👨‍💻 Internship Details
 
-**Name:** Santhosh K
+**Name:** Santhosh K/
 **Organization:** Oasis Infobyte  
 **Internship Role:** Data Analytics Intern  
 **Internship Level:** Level 1  
