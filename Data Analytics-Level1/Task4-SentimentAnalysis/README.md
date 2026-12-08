@@ -1,4 +1,4 @@
-# 😊 Oasis Infobyte - Data Analytics | Sentiment Analysis – Level 1 Task 4
+# Oasis Infobyte - Data Analytics | Sentiment Analysis – Level 1 Task 4
 
 A Machine Learning-based Sentiment Analysis system that classifies textual comments into **Positive, Negative, and Neutral** categories using Natural Language Processing (NLP) and Machine Learning techniques.
 
@@ -105,14 +105,7 @@ Therefore, Logistic Regression was selected as the final sentiment classificatio
 - **Customer Satisfaction Analysis:** Discover areas for service improvement.
 - **Brand Reputation Monitoring:** Understand public perception of businesses.
 
-## 🚀 Future Enhancements
 
-- Develop an interactive Streamlit sentiment analysis dashboard.
-- Implement real-time sentiment prediction.
-- Add CSV upload and bulk prediction.
-- Maintain prediction history.
-- Compare additional Machine Learning and Deep Learning models.
-- Explore Transformer-based sentiment classification.
 
 ## ▶️ Installation and Execution
 
