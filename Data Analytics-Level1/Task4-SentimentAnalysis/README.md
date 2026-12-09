@@ -30,13 +30,14 @@ Build a Machine Learning model that classifies text data into three sentiment ca
 - Joblib
 
 
-## 🌐 Live Demo
+## 🚀 Live Demo
 
-Explore the deployed Sentiment Analysis Dashboard:
+Explore the interactive Sentiment Analysis Dashboard:
 
-🚀 **[Launch Sentiment Review Analytics](https://sentiment-review-analytics.lovable.app)**
+🔗 **[Launch Sentiment Analysis Dashboard](https://mood-meter-21--6gxjgmro.preview.emergentagent.com/)**
 
-The web application provides an interactive interface for sentiment analysis and customer review insights.
+Experience real-time sentiment prediction, model comparison, prediction history, and CSV upload/download functionality.
+
 
 
 ## 📂 Project Structure
