@@ -120,10 +120,6 @@ The comparison of Linear Regression, Ridge Regression, and Lasso Regression prov
 
 ### Santhosh K
 
-- **Degree:** B.Tech - Artificial Intelligence and Data Science
+- **Degree:** B.Tech – Artificial Intelligence and Data Science
 - **Internship:** Data Analytics Intern
 - **Organization:** Oasis Infobyte
-
-## Tags
-
-`Python` `DataAnalytics` `EDA` `Pandas` `NumPy` `Matplotlib` `Seaborn` `DataVisualization` `OasisInfobyte` `OIBSIP` `MachineLearning` `LinearRegression` `HousePricePrediction`
