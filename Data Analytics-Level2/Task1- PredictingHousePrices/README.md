@@ -122,4 +122,4 @@ The comparison of Linear Regression, Ridge Regression, and Lasso Regression prov
 
 - **Degree:** B.Tech – Artificial Intelligence and Data Science
 - **Internship:** Data Analytics Intern
-- **Organization:** Oasis Infobyte
+- **Organization:** Oasis Infobyte  
