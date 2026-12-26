@@ -116,7 +116,7 @@ Task4-UnveilingAndroidAppMarket/
 
 ## Run the analysis
 
-Open `main/Unveiling the Android App Market (Google Play Store Analysis) .ipynb` in Jupyter and run the cells in order. The notebook uses Python with Pandas, NumPy, Matplotlib, Seaborn, Plotly, and VADER Sentiment. Install missing packages in the notebook environment before running it.
+Open `main/Unveiling the Android App.ipynb` in Jupyter and run the cells in order. The notebook uses Python with Pandas, NumPy, Matplotlib, Seaborn, Plotly, and VADER Sentiment. Install missing packages in the notebook environment before running it.
 
 ## Conclusion
 
