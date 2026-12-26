@@ -187,7 +187,6 @@ Open the project notebook and execute the cells sequentially to perform preproce
 - Quantitative performance evaluation.
 - Meaningful visualizations and analytical insights.
 
-*Actual performance results depend on the executed experiments and dataset.*
 
 ## Limitations
 
